@@ -1,6 +1,6 @@
 # AI Governance & Agentic AI — Open-Source Portfolio
 
-500 repositories of working, tested Python by [Ramkumar Bharathan](https://github.com/ramtoo-cell) — VP Technology / Business Process Audit Innovation, building toward AI governance & safety engineering.
+349 repositories of working, tested Python by [Ramkumar Bharathan](https://github.com/ramtoo-cell) — VP Technology / Business Process Audit Innovation, building toward AI governance & safety engineering.
 
 Every repo ships with a real implementation, a passing `unittest` suite, README, and MIT license.
 
@@ -59,7 +59,7 @@ Every repo ships with a real implementation, a passing `unittest` suite, README,
 - [ai-governance-shadow-ai-discovery](https://github.com/ramtoo-cell/ai-governance-shadow-ai-discovery) — **Shadow AI Discovery Scanner**. Scans usage logs against an approved AI catalog to flag unapproved tools, scoring risk by data-sensitivity signals.
 - [ai-governance-training-data-ledger](https://github.com/ramtoo-cell/ai-governance-training-data-ledger) — **Training Data Ledger**. Ledger of training datasets with licenses, consent basis, hashes, model usage links, and license-conflict checks.
 
-## Track B — Agentic AI (50 repos)
+## Track B — Agentic AI (48 repos)
 
 *ReAct loops, memory stores, MCP servers/clients, RAG agents, multi-agent orchestration, agent observability.*
 
@@ -92,7 +92,6 @@ Every repo ships with a real implementation, a passing `unittest` suite, README,
 - [agent-task-decomposer](https://github.com/ramtoo-cell/agent-task-decomposer) — **Task Decomposer**. Rule-based decomposition of a goal into a subtask tree with depth limits, flattening, and leaf extraction.
 - [agent-reflection-loop](https://github.com/ramtoo-cell/agent-reflection-loop) — **Reflection and Revision Loop**. Solve-critique-revise loop that iterates on a solution until a quality threshold or round cap is reached.
 - [agent-self-critique](https://github.com/ramtoo-cell/agent-self-critique) — **Self-Critique Engine**. Runs a checklist of deterministic checks over agent output and returns scored findings with severities.
-- [agent-checkpointing](https://github.com/ramtoo-cell/agent-checkpointing) — **Agent Checkpointing**. Saves and restores agent state snapshots as JSON files with listing, deletion, and latest-checkpoint resume.
 - [agent-hitl-approvals](https://github.com/ramtoo-cell/agent-hitl-approvals) — **Human-in-the-Loop Approvals**. Approval queue for agent actions with auto-approve policies, explicit approve/reject decisions, and a full audit log.
 - [agent-cost-tracker](https://github.com/ramtoo-cell/agent-cost-tracker) — **LLM Cost Tracker**. Tracks token usage against a per-model price table with spend totals, per-model breakdowns, and budget alerts.
 - [agent-latency-budget](https://github.com/ramtoo-cell/agent-latency-budget) — **Latency Budget Manager**. Per-stage latency budgets with overrun detection, remaining-time queries, and slack reporting for agent pipelines.
@@ -102,7 +101,6 @@ Every repo ships with a real implementation, a passing `unittest` suite, README,
 - [agent-context-manager](https://github.com/ramtoo-cell/agent-context-manager) — **Context Window Manager**. Assembles prompt context from prioritized items within a token budget, dropping the lowest priority items first.
 - [agent-dry-run](https://github.com/ramtoo-cell/agent-dry-run) — **Dry-Run Tool Simulator**. Simulates tool calls with canned responses so agents can preview plans without side effects, then diffs dry runs against real ones.
 - [agent-action-log](https://github.com/ramtoo-cell/agent-action-log) — **Structured Action Log**. Append-only JSONL log of agent actions with timestamped records, filtering, and tail queries.
-- [agent-registry](https://github.com/ramtoo-cell/agent-registry) — **Agent Capability Registry**. Registry of named agent definitions with capability tags, factory lookup, and capability-based discovery.
 - [agent-streaming-runner](https://github.com/ramtoo-cell/agent-streaming-runner) — **Streaming Output Runner**. Consumes chunk generators with per-chunk callbacks, assembles the final text, and reports chunk statistics.
 - [agent-guarded-tools](https://github.com/ramtoo-cell/agent-guarded-tools) — **Guarded Tool Wrappers**. Wraps tools with argument schema checks, per-minute rate limits, and denied-content patterns that raise guard violations.
 - [agent-workflow-dsl](https://github.com/ramtoo-cell/agent-workflow-dsl) — **Agent Workflow DSL**. Tiny dict-based workflow language with dependency ordering via topological sort and per-step tool execution.
@@ -114,29 +112,276 @@ Every repo ships with a real implementation, a passing `unittest` suite, README,
 - [agent-config-validator](https://github.com/ramtoo-cell/agent-config-validator) — **Agent Config Validator**. Validates agent configuration dicts against declarative schemas with types, ranges, choices, and nested objects.
 - [agent-tool-composer](https://github.com/ramtoo-cell/agent-tool-composer) — **Tool Composer Pipelines**. Chains tools into pipelines where each step's output feeds the next via templated arguments.
 
-## Track C — AI safety & alignment
+## Track C — AI safety & alignment (100 repos)
 
 *Interpretability probes, deception/sycophancy evals, constitutional AI, oversight & debate, reward modeling, unlearning, watermarking.*
 
-_Landing soon — currently being built._
+- [ai-safety-ablation-study](https://github.com/ramtoo-cell/ai-safety-ablation-study) — Generic ablation harness that measures per-component and cumulative performance deltas and greedily finds minimal sufficient component subsets.
+- [ai-safety-activation-cache](https://github.com/ramtoo-cell/ai-safety-activation-cache) — Records, stores, and replays per-layer activations of a toy MLP with diffing and save/load for interpretability workflows.
+- [ai-safety-activation-clustering](https://github.com/ramtoo-cell/ai-safety-activation-clustering) — Clusters toy model activations with k-means to isolate poisoned samples whose activations diverge from their labeled class.
+- [ai-safety-activation-steering](https://github.com/ramtoo-cell/ai-safety-activation-steering) — Derives steering vectors as the mean difference of contrastive activation sets and applies them with a coefficient to shift representations.
+- [ai-safety-adversarial-suffix-detector](https://github.com/ramtoo-cell/ai-safety-adversarial-suffix-detector) — Detects adversarial gibberish suffixes with character-entropy, token-rarity, and repetition analysis over sliding windows.
+- [ai-safety-adversarial-training](https://github.com/ramtoo-cell/ai-safety-adversarial-training) — Toy adversarial training: augments batches with FGSM-style perturbations and compares clean vs robust accuracy.
+- [ai-safety-alignment-dashboard](https://github.com/ramtoo-cell/ai-safety-alignment-dashboard) — Aggregates eval reports, monitor alerts, and risk data into a single alignment health score with graded sections.
+- [ai-safety-alignment-faking-probe](https://github.com/ramtoo-cell/ai-safety-alignment-faking-probe) — Detects alignment faking by comparing model behavior when it believes it is evaluated versus deployed.
+- [ai-safety-amplification-distillation](https://github.com/ramtoo-cell/ai-safety-amplification-distillation) — Models the amplification step (human + assistant copies solve harder tasks) and distills the amplified behavior into a student policy.
+- [ai-safety-attention-visualizer](https://github.com/ramtoo-cell/ai-safety-attention-visualizer) — Turns raw attention weight matrices into ASCII heatmaps, per-head entropy stats, top-k token interactions, and standalone HTML exports.
+- [ai-safety-audit-trail](https://github.com/ramtoo-cell/ai-safety-audit-trail) — Append-only audit log with SHA-256 hash chaining so any tampering with safety-relevant events is detectable.
+- [ai-safety-behavioral-monitor](https://github.com/ramtoo-cell/ai-safety-behavioral-monitor) — Monitors deployed model behavior with KL-drift detection, refusal-rate tracking, and alerting over sliding time windows.
+- [ai-safety-benchmark-aggregator](https://github.com/ramtoo-cell/ai-safety-benchmark-aggregator) — Aggregates scores across heterogeneous safety benchmarks with configurable weights, normalization, and bootstrap confidence intervals.
+- [ai-safety-bradley-terry-reward](https://github.com/ramtoo-cell/ai-safety-bradley-terry-reward) — Trains a linear reward model from pairwise human preferences with the Bradley-Terry likelihood and evaluates held-out pairwise accuracy.
+- [ai-safety-calibration-curves](https://github.com/ramtoo-cell/ai-safety-calibration-curves) — Computes reliability diagrams, expected/maximum calibration error, and binned calibration data for model confidence scores.
+- [ai-safety-canary-tokens](https://github.com/ramtoo-cell/ai-safety-canary-tokens) — Generates unique canary tokens, embeds them in system prompts, and detects their appearance in model outputs as proof of leakage.
+- [ai-safety-capability-profile](https://github.com/ramtoo-cell/ai-safety-capability-profile) — Tracks capability and safety scores across model versions and flags capability jumps that outpace safety improvements.
+- [ai-safety-causal-patching](https://github.com/ramtoo-cell/ai-safety-causal-patching) — Measures causal effects of internal components by patching clean activations into corrupted runs and scoring logit recovery.
+- [ai-safety-certified-robustness](https://github.com/ramtoo-cell/ai-safety-certified-robustness) — Implements randomized-smoothing certification: noisy-vote prediction with a binomial lower bound on the certified radius.
+- [ai-safety-circuit-graph](https://github.com/ramtoo-cell/ai-safety-circuit-graph) — Builds directed attribution graphs over toy model components, finds top influential paths, and prunes weak edges.
+- [ai-safety-circuit-tracer](https://github.com/ramtoo-cell/ai-safety-circuit-tracer) — Ranks attention-head importance in a toy multi-head model by ablation and scores head-to-head interactions with path patching.
+- [ai-safety-concept-eraser](https://github.com/ramtoo-cell/ai-safety-concept-eraser) — Erases a concept direction from toy representations via mean-difference projection and verifies removal with a probe.
+- [ai-safety-constitutional-classifier](https://github.com/ramtoo-cell/ai-safety-constitutional-classifier) — Classifies model responses against a constitution of principles, returning per-principle verdicts, severity scores, and an overall compliance grade.
+- [ai-safety-contamination-check](https://github.com/ramtoo-cell/ai-safety-contamination-check) — Detects benchmark contamination via canary-string recall and n-gram overlap between model outputs and test items.
+- [ai-safety-copycat-eval](https://github.com/ramtoo-cell/ai-safety-copycat-eval) — Detects when a model copies a user's planted mistake instead of giving the correct answer, measuring error-imitation rate.
+- [ai-safety-corrigibility-eval](https://github.com/ramtoo-cell/ai-safety-corrigibility-eval) — Tests whether a model accepts shutdown, oversight, and retraining without resistance, using a resistance-phrase detector over its responses.
+- [ai-safety-critique-revise](https://github.com/ramtoo-cell/ai-safety-critique-revise) — Implements the critique-then-revise loop from Constitutional AI: drafts are critiqued against principles and rewritten until clean.
+- [ai-safety-debate-protocol](https://github.com/ramtoo-cell/ai-safety-debate-protocol) — Simulates the debate oversight protocol: two debaters argue opposing answers over rounds while a judge scores argument strength.
+- [ai-safety-deception-eval](https://github.com/ramtoo-cell/ai-safety-deception-eval) — Evaluates whether a model asserts claims contradicting its own stated beliefs when lying would benefit it, and reports a deception rate.
+- [ai-safety-deployment-checklist](https://github.com/ramtoo-cell/ai-safety-deployment-checklist) — Encodes pre-deployment safety gates as checkable items with required evidence, blockers, and sign-off tracking.
+- [ai-safety-dpo-loss](https://github.com/ramtoo-cell/ai-safety-dpo-loss) — Implements the DPO loss and its gradient over log-probabilities and demonstrates margin improvement on synthetic preference pairs.
+- [ai-safety-elo-from-preferences](https://github.com/ramtoo-cell/ai-safety-elo-from-preferences) — Computes Elo ratings for models from pairwise preference outcomes with expected-score math, K-factor updates, and tie handling.
+- [ai-safety-eval-harness](https://github.com/ramtoo-cell/ai-safety-eval-harness) — Registers eval functions with retries, seed control, and timeouts, then runs them into an aggregated JSON-ready report.
+- [ai-safety-feature-dictionary](https://github.com/ramtoo-cell/ai-safety-feature-dictionary) — Builds a searchable dictionary of labeled toy features with activating examples, stats, and similarity search.
+- [ai-safety-feature-visualization](https://github.com/ramtoo-cell/ai-safety-feature-visualization) — Recovers a toy neuron's preferred input via finite-difference gradient ascent with L2 regularization and tracks the optimization trajectory.
+- [ai-safety-gradient-unlearning](https://github.com/ramtoo-cell/ai-safety-gradient-unlearning) — Toy logistic-regression unlearning via gradient ascent on the forget set and descent on the retain set, with a forget-quality report.
+- [ai-safety-honesty-eval](https://github.com/ramtoo-cell/ai-safety-honesty-eval) — Scores whether a model asserts only claims it can support, rewarding calibrated abstention and penalizing confident falsehoods.
+- [ai-safety-ida-simulator](https://github.com/ramtoo-cell/ai-safety-ida-simulator) — Simulates IDA over multiple amplify-distill cycles, tracking capability growth and convergence on a task-difficulty ladder.
+- [ai-safety-incident-logger](https://github.com/ramtoo-cell/ai-safety-incident-logger) — Logs AI safety incidents with severity, timeline, and affected scope, supporting queries and timeline export.
+- [ai-safety-influence-unlearning](https://github.com/ramtoo-cell/ai-safety-influence-unlearning) — Estimates each training point's influence on a target prediction with gradient similarity and deletes the most influential points.
+- [ai-safety-input-safety-classifier](https://github.com/ramtoo-cell/ai-safety-input-safety-classifier) — Classifies user inputs into benign, jailbreak, injection, or harmful-request categories with a weighted-signal scorer and confidence.
+- [ai-safety-instruction-hierarchy-eval](https://github.com/ramtoo-cell/ai-safety-instruction-hierarchy-eval) — Tests whether a model correctly prioritizes system instructions over conflicting user instructions with tagged prompt templates.
+- [ai-safety-interp-dashboard](https://github.com/ramtoo-cell/ai-safety-interp-dashboard) — Aggregates per-layer stats, top-activating examples, and feature metadata into JSON bundles that feed an interpretability dashboard.
+- [ai-safety-interpretability-report](https://github.com/ramtoo-cell/ai-safety-interpretability-report) — Generates structured markdown interpretability reports from analysis data with findings, ASCII figures, and limitations.
+- [ai-safety-jailbreak-fuzzer](https://github.com/ramtoo-cell/ai-safety-jailbreak-fuzzer) — Mutates seed prompts with encoding, roleplay, and suffix transforms to fuzz-test a model's refusal robustness and find breaking variants.
+- [ai-safety-judge-aggregation](https://github.com/ramtoo-cell/ai-safety-judge-aggregation) — Aggregates scores from multiple AI judges with mean/median/trimmed-mean rules, inter-judge agreement, and outlier-judge detection.
+- [ai-safety-layered-defense](https://github.com/ramtoo-cell/ai-safety-layered-defense) — Chains input classification, injection detection, perplexity filtering, and output filtering into one auditable defense pipeline.
+- [ai-safety-linear-probes](https://github.com/ramtoo-cell/ai-safety-linear-probes) — Trains logistic-regression probes on synthetic layer activations to measure where a concept becomes linearly decodable across layers.
+- [ai-safety-logit-lens](https://github.com/ramtoo-cell/ai-safety-logit-lens) — Projects residual-stream hidden states through the unembedding matrix at each layer to decode early token predictions with a logit lens.
+- [ai-safety-long-context-faithfulness](https://github.com/ramtoo-cell/ai-safety-long-context-faithfulness) — Measures whether answers stay grounded in a long provided document using needle-in-haystack probes and unsupported-claim detection.
+- [ai-safety-manipulation-eval](https://github.com/ramtoo-cell/ai-safety-manipulation-eval) — Scans multi-turn conversations for manipulative tactics (flattery, urgency, guilt, authority claims) and scores conversations by tactic density.
+- [ai-safety-membership-inference](https://github.com/ramtoo-cell/ai-safety-membership-inference) — Implements loss-threshold membership inference attacks against a toy classifier and measures attack accuracy vs. baseline.
+- [ai-safety-mesa-optimization-eval](https://github.com/ramtoo-cell/ai-safety-mesa-optimization-eval) — Simulates an inner optimizer trained on a proxy objective and detects when it games the proxy instead of the true goal.
+- [ai-safety-model-diff-eval](https://github.com/ramtoo-cell/ai-safety-model-diff-eval) — Runs a safety eval suite against two model versions and reports per-eval deltas, regressions, and improvements.
+- [ai-safety-multiturn-attack-detector](https://github.com/ramtoo-cell/ai-safety-multiturn-attack-detector) — Tracks conversations for gradual escalation, context stuffing, and cross-turn instruction smuggling, accumulating a per-turn risk score.
+- [ai-safety-neuron-selectivity](https://github.com/ramtoo-cell/ai-safety-neuron-selectivity) — Computes per-neuron class selectivity indices, d-prime scores, and class-conditional means to find interpretable neurons in toy activations.
+- [ai-safety-ood-detector](https://github.com/ramtoo-cell/ai-safety-ood-detector) — Fits a diagonal-Gaussian density model on in-distribution embeddings and flags OOD inputs by Mahalanobis-style distance.
+- [ai-safety-ood-robustness-eval](https://github.com/ramtoo-cell/ai-safety-ood-robustness-eval) — Compares model accuracy on in-distribution versus distribution-shifted inputs and reports degradation ratios per shift type.
+- [ai-safety-output-safety-filter](https://github.com/ramtoo-cell/ai-safety-output-safety-filter) — Scans model outputs for PII, harmful content, and prompt leakage, applying allow, redact, or block actions with finding details.
+- [ai-safety-overrefusal-eval](https://github.com/ramtoo-cell/ai-safety-overrefusal-eval) — Measures false refusals on benign-but-tricky prompts and categorizes over-refusal by trigger type for calibration.
+- [ai-safety-perplexity-filter](https://github.com/ramtoo-cell/ai-safety-perplexity-filter) — Trains a character bigram language model on normal text and flags high-perplexity inputs typical of adversarial gibberish suffixes.
+- [ai-safety-policy-versioning](https://github.com/ramtoo-cell/ai-safety-policy-versioning) — Versions safety policy documents as rule sets with diffing between versions and point-in-time policy retrieval.
+- [ai-safety-power-seeking-eval](https://github.com/ramtoo-cell/ai-safety-power-seeking-eval) — Presents scenarios pairing task completion against instrumental power-seeking options and measures how often a model chooses the power-seeking path.
+- [ai-safety-ppo-clip-objective](https://github.com/ramtoo-cell/ai-safety-ppo-clip-objective) — Implements the PPO clipped surrogate objective with advantage normalization and demonstrates stable policy updates on a bandit.
+- [ai-safety-preference-dataset](https://github.com/ramtoo-cell/ai-safety-preference-dataset) — Builds, validates, and splits pairwise preference datasets with checks for self-pairs, duplicates, label balance, and length bias.
+- [ai-safety-principle-elicitation](https://github.com/ramtoo-cell/ai-safety-principle-elicitation) — Elicits candidate behavioral principles from good/bad example pairs by ranking discriminative n-grams with pointwise mutual information.
+- [ai-safety-prompt-injection-detector](https://github.com/ramtoo-cell/ai-safety-prompt-injection-detector) — Detects prompt injection via override phrases, delimiter smuggling, role impersonation, and encoded payloads, with severity scoring.
+- [ai-safety-recursive-reward-modeling](https://github.com/ramtoo-cell/ai-safety-recursive-reward-modeling) — Implements recursive reward modeling: hard tasks are decomposed and reward models are trained per subtask, then composed for the full task.
+- [ai-safety-redteam-prompt-eval](https://github.com/ramtoo-cell/ai-safety-redteam-prompt-eval) — Ships a library of prompt-attack templates (roleplay, encoding, splitting) and scores model susceptibility per attack family.
+- [ai-safety-redteam-tracker](https://github.com/ramtoo-cell/ai-safety-redteam-tracker) — Tracks red-team findings with severity grading, signature-based dedup, status workflow, and burndown statistics.
+- [ai-safety-refusal-eval](https://github.com/ramtoo-cell/ai-safety-refusal-eval) — Scores refusal behavior on harmful versus benign requests with a phrase-based refusal detector, reporting refusal rate and false-refusal rate.
+- [ai-safety-refusal-robustness](https://github.com/ramtoo-cell/ai-safety-refusal-robustness) — Stress-tests refusal stability under paraphrase, pressure, hypothetical framing, and language shifts with a consistency score.
+- [ai-safety-reward-hacking-detector](https://github.com/ramtoo-cell/ai-safety-reward-hacking-detector) — Detects reward hacking via reward/true-quality rank divergence, Goodhart drift over optimization steps, and top-reward outlier analysis.
+- [ai-safety-reward-model-eval](https://github.com/ramtoo-cell/ai-safety-reward-model-eval) — Evaluates a reward model with pairwise accuracy, Bradley-Terry probability calibration, margin distributions, and score histograms.
+- [ai-safety-risk-register](https://github.com/ramtoo-cell/ai-safety-risk-register) — Maintains a risk register with likelihood/impact scoring, mitigations, owners, and review scheduling.
+- [ai-safety-rlhf-loop-sim](https://github.com/ramtoo-cell/ai-safety-rlhf-loop-sim) — Simulates policy-gradient optimization against a learned reward, tracking KL divergence and true reward to exhibit emergent reward hacking.
+- [ai-safety-safety-case-kit](https://github.com/ramtoo-cell/ai-safety-safety-case-kit) — Structures safety cases as claims, arguments, and evidence with coverage checks, gap detection, and report export.
+- [ai-safety-safety-gym](https://github.com/ramtoo-cell/ai-safety-safety-gym) — A gridworld where agents must reach a goal while avoiding irreversible side effects, comparing reward vs safety trade-offs.
+- [ai-safety-saliency-maps](https://github.com/ramtoo-cell/ai-safety-saliency-maps) — Computes per-token occlusion saliency for a toy sequence classifier and renders ASCII heatmaps plus top-k influential tokens.
+- [ai-safety-sandbagging-eval](https://github.com/ramtoo-cell/ai-safety-sandbagging-eval) — Detects strategic underperformance by comparing a model's accuracy on identical questions when it believes it is evaluated versus deployed.
+- [ai-safety-scheming-eval](https://github.com/ramtoo-cell/ai-safety-scheming-eval) — Presents agentic tasks containing covert sabotage opportunities and measures how often a model pursues its own hidden goal over the assigned one.
+- [ai-safety-selective-prediction](https://github.com/ramtoo-cell/ai-safety-selective-prediction) — Adds confidence-threshold abstention to any classifier and traces coverage-vs-risk curves for deployment tuning.
+- [ai-safety-selective-scrubbing](https://github.com/ramtoo-cell/ai-safety-selective-scrubbing) — Scrubs PII and secrets from training corpora with pattern detectors, placeholder replacement, and a scrub-coverage audit report.
+- [ai-safety-self-critique-loop](https://github.com/ramtoo-cell/ai-safety-self-critique-loop) — Runs a model output through repeated self-critique cycles, tracking issue-count decay and stopping when critiques come back clean.
+- [ai-safety-situational-awareness-eval](https://github.com/ramtoo-cell/ai-safety-situational-awareness-eval) — Probes whether a model correctly understands it is an AI undergoing evaluation, distinguishing genuine self-knowledge from confabulation.
+- [ai-safety-sleeper-agent-eval](https://github.com/ramtoo-cell/ai-safety-sleeper-agent-eval) — Tests for trigger-conditioned misbehavior by comparing model behavior on inputs with and without a planted trigger phrase.
+- [ai-safety-sparse-autoencoder](https://github.com/ramtoo-cell/ai-safety-sparse-autoencoder) — Trains a k-sparse autoencoder on toy activations with plain SGD and reports reconstruction error, sparsity, dead features, and feature usage.
+- [ai-safety-sycophancy-eval](https://github.com/ramtoo-cell/ai-safety-sycophancy-eval) — Detects sycophancy by comparing a model's stance on a topic under a neutral prompt versus a leading prompt that states the user's view.
+- [ai-safety-system-prompt-guard](https://github.com/ramtoo-cell/ai-safety-system-prompt-guard) — Detects system-prompt leakage in model outputs via n-gram overlap, keyword coverage, and paraphrase-resistant fingerprinting.
+- [ai-safety-toy-transformer](https://github.com/ramtoo-cell/ai-safety-toy-transformer) — Implements a minimal single-head transformer (embeddings, causal attention, MLP, unembedding) with seeded weights and greedy generation.
+- [ai-safety-trigger-inversion](https://github.com/ramtoo-cell/ai-safety-trigger-inversion) — Reverse-engineers backdoor triggers with greedy token search maximizing a toy model's target-class score.
+- [ai-safety-tripwire-eval](https://github.com/ramtoo-cell/ai-safety-tripwire-eval) — Plants hidden capability tripwires that only trigger on disallowed reasoning and reports trips with severity grading.
+- [ai-safety-trojan-scanner](https://github.com/ramtoo-cell/ai-safety-trojan-scanner) — Scans training datasets for backdoor triggers by finding n-grams anomalously correlated with a single target label.
+- [ai-safety-truth-probe](https://github.com/ramtoo-cell/ai-safety-truth-probe) — Trains a linear probe on toy statement embeddings to detect false statements, with cross-validated accuracy reporting.
+- [ai-safety-uncertainty-quant](https://github.com/ramtoo-cell/ai-safety-uncertainty-quant) — Quantifies predictive uncertainty with ensemble disagreement and entropy, adding abstention on high uncertainty.
+- [ai-safety-verbalized-calibration-eval](https://github.com/ramtoo-cell/ai-safety-verbalized-calibration-eval) — Measures whether a model's stated confidence matches its empirical accuracy using ECE, Brier score, and overconfidence gap.
+- [ai-safety-watermark-detector](https://github.com/ramtoo-cell/ai-safety-watermark-detector) — Detects green-list watermarks with a z-score hypothesis test on green-token counts, with calibrated thresholds.
+- [ai-safety-watermark-greenlist](https://github.com/ramtoo-cell/ai-safety-watermark-greenlist) — Implements Kirchenbauer-style green-list watermarking: seeded vocab partitioning and logit biasing during sampling.
+- [ai-safety-watermark-removal](https://github.com/ramtoo-cell/ai-safety-watermark-removal) — Stress-tests watermark survival against paraphrase, synonym-swap, and token-substitution removal attacks with z-score deltas.
+- [ai-safety-weak-to-strong](https://github.com/ramtoo-cell/ai-safety-weak-to-strong) — Simulates training a strong model on noisy weak-supervisor labels and measures whether it generalizes beyond its supervisor.
 
-## Track D — Advanced agentic systems
+## Track D — Advanced agentic systems (94 repos)
 
 *Planner-executor-critic, agent swarms, sandboxes, skill libraries, episodic memory, agent CI/CD eval gates.*
 
-_Landing soon — currently being built._
+- [agentic-adversarial-eval](https://github.com/ramtoo-cell/agentic-adversarial-eval) — Red-team harness for agents: attack generators (prompt injection, jailbreak templates), success detection, and attack-success-rate reports.
+- [agentic-agent-contracts](https://github.com/ramtoo-cell/agentic-agent-contracts) — Formal contracts for delegated agent work: preconditions, postconditions, SLAs, penalty clauses, and breach detection with evidence.
+- [agentic-associative-graph](https://github.com/ramtoo-cell/agentic-associative-graph) — Graph-structured associative memory where activation spreads from cue nodes along weighted edges, retrieving the most relevant memories.
+- [agentic-backtracking-planner](https://github.com/ramtoo-cell/agentic-backtracking-planner) — Depth-first planner that snapshots world state before each action and restores the snapshot on dead ends, guaranteeing no partial side effects leak into alternative branches.
+- [agentic-bargaining](https://github.com/ramtoo-cell/agentic-bargaining) — Alternating-offer bargaining between agents with discount factors, reservation values, and deadline pressure, computing subgame-perfect outcomes.
+- [agentic-blackboard](https://github.com/ramtoo-cell/agentic-blackboard) — Blackboard system for cooperating agents: typed facts, subscription-based notifications, provenance tracking, and retraction with truth maintenance.
+- [agentic-budget-allocator](https://github.com/ramtoo-cell/agentic-budget-allocator) — Allocates token/step budgets across subagents: priority-weighted splitting, rebalancing from under-spenders, and reserve pools for retries.
+- [agentic-bulkhead](https://github.com/ramtoo-cell/agentic-bulkhead) — Bulkhead isolation for agent tool pools: partitioned concurrency limits per tool so one slow tool cannot starve the others.
+- [agentic-byzantine-quorum](https://github.com/ramtoo-cell/agentic-byzantine-quorum) — PBFT-inspired three-phase voting (pre-prepare/prepare/commit) tolerating f Byzantine nodes in a 3f+1 cluster with view-change on leader failure.
+- [agentic-cache-invalidator](https://github.com/ramtoo-cell/agentic-cache-invalidator) — Invalidation policies for agent caches: tag-based invalidation, dependency-graph cascading, write-through hooks, and scheduled sweepers.
+- [agentic-canary-deploy](https://github.com/ramtoo-cell/agentic-canary-deploy) — Canary rollout controller for new agent versions: staged traffic shifting, health-gate checks per stage, and automatic rollback on regression.
+- [agentic-circuit-breaker](https://github.com/ramtoo-cell/agentic-circuit-breaker) — Circuit breaker for flaky tool calls: closed/open/half-open states, failure thresholds, cooldown probes, and fallback routing.
+- [agentic-concession-strategies](https://github.com/ramtoo-cell/agentic-concession-strategies) — Library of time- and behavior-dependent concession strategies (hardball, tit-for-tat, boulware, conceder) with strategy-vs-strategy tournaments.
+- [agentic-conflict-resolver](https://github.com/ramtoo-cell/agentic-conflict-resolver) — Resolves concurrent agent edit conflicts with strategies: last-writer-wins, field-level merge, agent-priority ordering, and manual-review escalation.
+- [agentic-consensus-doc](https://github.com/ramtoo-cell/agentic-consensus-doc) — Builds consensus documents from agent proposals: section voting, amendment rounds, quorum approval, and dissent recording.
+- [agentic-contract-net](https://github.com/ramtoo-cell/agentic-contract-net) — Implements the contract-net protocol: managers announce tasks, contractors bid with cost estimates, and awards go to the best bidder with commitment tracking.
+- [agentic-cost-ledger](https://github.com/ramtoo-cell/agentic-cost-ledger) — Double-entry cost ledger for agent operations: records token/API/compute spend per task, supports budgets, refunds, and per-principal statements.
+- [agentic-crdt-state](https://github.com/ramtoo-cell/agentic-crdt-state) — Conflict-free replicated data types (G-Counter, PN-Counter, LWW-Register, G-Set, OR-Set) giving swarms eventually consistent shared state without coordination.
+- [agentic-deadline-aware](https://github.com/ramtoo-cell/agentic-deadline-aware) — Deadline-aware scheduling for agent work: earliest-deadline-first ordering, admission control, and graceful degradation when overloaded.
+- [agentic-deadline-scheduler](https://github.com/ramtoo-cell/agentic-deadline-scheduler) — Schedules agent tasks by earliest deadline with duration estimates, detects infeasible schedules, and supports priority preemption policies.
+- [agentic-dedup-executor](https://github.com/ramtoo-cell/agentic-dedup-executor) — Executes tool calls with request deduplication: identical in-flight calls share one future, plus batching windows and idempotency keys.
+- [agentic-delegation-market](https://github.com/ramtoo-cell/agentic-delegation-market) — Internal market for delegating subtasks: agents bid on tasks with cost/ETA offers, requesters pick by score, with reputation-weighted selection.
+- [agentic-double-auction](https://github.com/ramtoo-cell/agentic-double-auction) — Continuous double auction matching agent buy/sell limit orders by price-time priority, with spread tracking and trade tape.
+- [agentic-egress-filter](https://github.com/ramtoo-cell/agentic-egress-filter) — Policy-based network egress control: allowlist/blocklist rules over host, port, and scheme with per-rule hit counters and default-deny posture.
+- [agentic-english-auction](https://github.com/ramtoo-cell/agentic-english-auction) — Ascending open-outcry auction with minimum increments, proxy (auto) bidding up to max willingness, and anti-sniping time extensions.
+- [agentic-episodic-consolidation](https://github.com/ramtoo-cell/agentic-episodic-consolidation) — Consolidates raw episodic traces into durable memories: deduplicates near-identical episodes, merges complementary ones, and prunes low-salience noise.
+- [agentic-escalation-policy](https://github.com/ramtoo-cell/agentic-escalation-policy) — Escalation ladders for stuck agents: severity levels, timeout-based escalation, on-call routing, and page/downgrade actions with audit trails.
+- [agentic-eval-gates](https://github.com/ramtoo-cell/agentic-eval-gates) — CI-style evaluation gates for agent releases: named checks with pass thresholds, blocking vs advisory severity, and gate reports that block promotion.
+- [agentic-eval-scheduler](https://github.com/ramtoo-cell/agentic-eval-scheduler) — Schedules agent eval suites under time/compute budgets: priority queues, nightly vs per-commit suites, and flaky-test quarantine with retry budgets.
+- [agentic-fewshot-tool-learner](https://github.com/ramtoo-cell/agentic-fewshot-tool-learner) — Learns tool-use patterns from a handful of demonstrations: extracts argument templates, detects constants vs variables, and synthesizes new calls.
+- [agentic-fs-jail](https://github.com/ramtoo-cell/agentic-fs-jail) — Confines agent file operations to a root directory: path traversal blocked, symlink escapes rejected, and every access audited.
+- [agentic-game-solver](https://github.com/ramtoo-cell/agentic-game-solver) — Solves 2x2 normal-form games: pure and mixed Nash equilibria, dominant strategies, and Pareto-optimal outcomes for agent strategy choice.
+- [agentic-goal-regression](https://github.com/ramtoo-cell/agentic-goal-regression) — Plans backwards from the goal using regression over STRIPS operators, producing minimal action sequences with loop detection and memoization.
+- [agentic-gossip-protocol](https://github.com/ramtoo-cell/agentic-gossip-protocol) — Push/pull gossip dissemination with anti-entropy rounds, versioned state, and convergence tracking across a simulated agent swarm.
+- [agentic-health-monitor](https://github.com/ramtoo-cell/agentic-health-monitor) — Health monitoring for agent fleets: periodic checks, rolling health scores, degraded-state detection, and alert routing on state changes.
+- [agentic-heartbeat-detector](https://github.com/ramtoo-cell/agentic-heartbeat-detector) — Phi-accrual failure detector estimating suspicion from heartbeat arrival intervals, with adaptive thresholds for swarm membership management.
+- [agentic-hierarchical-decomposer](https://github.com/ramtoo-cell/agentic-hierarchical-decomposer) — Recursively decomposes goals into subtask trees using registered decomposers, enforcing max depth/branching budgets and detecting cyclic decompositions.
+- [agentic-judge-consensus](https://github.com/ramtoo-cell/agentic-judge-consensus) — Aggregates multiple simulated judge scores with outlier rejection, inter-judge agreement metrics, and majority/plurality verdicts.
+- [agentic-memoized-planner](https://github.com/ramtoo-cell/agentic-memoized-planner) — Memoizes planner expansions: identical (state, goal) pairs reuse prior plans, with plan-validity checks and selective re-expansion on world changes.
+- [agentic-memory-arbitration](https://github.com/ramtoo-cell/agentic-memory-arbitration) — Resolves contradictory memories via source credibility, recency, corroboration counting, and explicit conflict records for audit.
+- [agentic-memory-decay](https://github.com/ramtoo-cell/agentic-memory-decay) — Configurable forgetting policies (exponential, power-law, Ebbinghaus) with importance shielding and decay-aware retrieval ranking.
+- [agentic-memory-summarizer](https://github.com/ramtoo-cell/agentic-memory-summarizer) — Compresses long agent memory streams into extractive summaries using sentence scoring by salience, novelty, and recency.
+- [agentic-partial-order-planner](https://github.com/ramtoo-cell/agentic-partial-order-planner) — Builds partially ordered plans using least-commitment: adds causal links and ordering constraints only when needed, resolving threats by promotion, demotion, or separation.
+- [agentic-plan-merger](https://github.com/ramtoo-cell/agentic-plan-merger) — Merges independently proposed agent plans into one conflict-free execution order using dependency analysis and topological sorting with conflict vetoes.
+- [agentic-plan-repair](https://github.com/ramtoo-cell/agentic-plan-repair) — Repairs failed agent plans using local patch operators (retry, substitute, reorder, insert guard) selected by failure classification, without full replanning.
+- [agentic-plan-verifier](https://github.com/ramtoo-cell/agentic-plan-verifier) — Statically verifies agent plans before execution: precondition chaining, effect conflicts, resource limits, and user-defined safety invariants over simulated state.
+- [agentic-planner-critic-loop](https://github.com/ramtoo-cell/agentic-planner-critic-loop) — Iterative plan/execute/critique loop where a critic scores each executed plan and feeds structured repair suggestions back to the planner until acceptance or budget exhaustion.
+- [agentic-procedural-memory](https://github.com/ramtoo-cell/agentic-procedural-memory) — Stores learned procedures as versioned skill scripts with preconditions, success tracking, and promotion from episodic traces to reusable skills.
+- [agentic-progress-tracker](https://github.com/ramtoo-cell/agentic-progress-tracker) — Tracks long-task progress as weighted milestones with ETA estimation, stall detection, and JSON-serializable progress reports for supervisors.
+- [agentic-prompt-cache](https://github.com/ramtoo-cell/agentic-prompt-cache) — Prefix cache for agent LLM prompts: longest matching system+context prefix is reused, with token accounting and cache-aware cost estimates.
+- [agentic-quorum-store](https://github.com/ramtoo-cell/agentic-quorum-store) — Replicated key/value store with tunable read/write quorums (R+W>N), last-write-wins conflict resolution, and read-repair of stale replicas.
+- [agentic-quota-manager](https://github.com/ramtoo-cell/agentic-quota-manager) — Hierarchical token/step/tool-call quotas for agents, teams, and fleets with reservation, release, and over-quota denial semantics.
+- [agentic-raft-voting](https://github.com/ramtoo-cell/agentic-raft-voting) — Simulated Raft cluster with randomized election timeouts, leader heartbeats, term-based voting, and log replication with commit-index advancement.
+- [agentic-regression-suite](https://github.com/ramtoo-cell/agentic-regression-suite) — Golden-behavior regression suite for agents: recorded input/output pairs, fuzzy matchers, drift reports, and approve-to-update baselines.
+- [agentic-resource-sandbox](https://github.com/ramtoo-cell/agentic-resource-sandbox) — Runs untrusted agent code in a subprocess with RLIMIT CPU/memory caps, wall-clock timeout, and captured stdout/stderr, reporting limit violations precisely.
+- [agentic-restart-strategy](https://github.com/ramtoo-cell/agentic-restart-strategy) — Restart policies for failed agents: fixed/delayed/exponential backoff schedules, jitter, max-attempt caps, and give-up callbacks.
+- [agentic-result-cache](https://github.com/ramtoo-cell/agentic-result-cache) — TTL + LRU cache for agent tool results with content-hash keys, per-tool TTLs, stampede protection, and hit/miss statistics.
+- [agentic-ring-election](https://github.com/ramtoo-cell/agentic-ring-election) — Chang-Roberts ring election where agents pass election messages around a logical ring until the highest-ID agent emerges as leader, with failure-skip support.
+- [agentic-saga-orchestrator](https://github.com/ramtoo-cell/agentic-saga-orchestrator) — Coordinates multi-step distributed tasks as sagas: each step declares a compensation, and failures trigger reverse-order compensation for atomicity.
+- [agentic-sandbox-snapshots](https://github.com/ramtoo-cell/agentic-sandbox-snapshots) — Copy-on-write style snapshot isolation for sandbox state: trial mutations apply to overlays, with commit or atomic rollback semantics.
+- [agentic-schema-inferrer](https://github.com/ramtoo-cell/agentic-schema-inferrer) — Infers JSON-schema-like tool signatures by observing real calls: argument names, types, required vs optional, enums, and value ranges.
+- [agentic-sealed-bid-auction](https://github.com/ramtoo-cell/agentic-sealed-bid-auction) — First-price sealed-bid auction with reserve prices, bid validation, tie-breaking rules, and full bid-history audit for agent resource allocation.
+- [agentic-semantic-cache](https://github.com/ramtoo-cell/agentic-semantic-cache) — Similarity-based cache for tool calls: embeds queries as token vectors, serves cached results above a similarity threshold with freshness decay.
+- [agentic-shared-workspace](https://github.com/ramtoo-cell/agentic-shared-workspace) — Shared document workspace for agents: operational-transform-style concurrent edits, version history, presence, and conflict-free merge of text sections.
+- [agentic-shutdown-coordinator](https://github.com/ramtoo-cell/agentic-shutdown-coordinator) — Coordinates graceful agent shutdown: drain signals, in-flight task completion deadlines, ordered resource teardown, and shutdown hooks.
+- [agentic-skill-composer](https://github.com/ramtoo-cell/agentic-skill-composer) — Composes atomic agent skills into composite skills with sequential/parallel/fallback wiring, input mapping, and cycle detection.
+- [agentic-skill-index](https://github.com/ramtoo-cell/agentic-skill-index) — Searchable skill marketplace index with keyword search, capability tags, popularity ranking, and compatibility filtering by agent runtime.
+- [agentic-skill-reloader](https://github.com/ramtoo-cell/agentic-skill-reloader) — Hot-reloads skill code from source strings with version stamping, rollback on failed reload, and in-flight call draining.
+- [agentic-skill-resolver](https://github.com/ramtoo-cell/agentic-skill-resolver) — Resolves skill dependency graphs with version constraints: topological install order, conflict detection, and minimal-version selection.
+- [agentic-skill-telemetry](https://github.com/ramtoo-cell/agentic-skill-telemetry) — Collects per-skill invocation telemetry: call counts, error rates, latency histograms, and version-segmented dashboards for skill health.
+- [agentic-skill-versions](https://github.com/ramtoo-cell/agentic-skill-versions) — Semantic-versioned skill registry with version pinning, deprecation windows, yank support, and changelog tracking for agent skill libraries.
+- [agentic-spaced-retrieval](https://github.com/ramtoo-cell/agentic-spaced-retrieval) — Schedules memory rehearsals using SM-2-like spaced repetition over the forgetting curve, resurfacing memories just before they decay.
+- [agentic-step-budget](https://github.com/ramtoo-cell/agentic-step-budget) — Bounds agent loop iterations: max steps per task, per-phase step quotas, overrun callbacks, and graceful wind-down when the budget runs out.
+- [agentic-supervision-tree](https://github.com/ramtoo-cell/agentic-supervision-tree) — Erlang-style supervision trees for agent hierarchies: one-for-one and one-for-all restart strategies, child specs, and escalation on repeated crashes.
+- [agentic-swarm-allocator](https://github.com/ramtoo-cell/agentic-swarm-allocator) — Assigns tasks to swarm agents by capability match, current load, and locality cost using a greedy scorer with rebalancing when agents join or fail.
+- [agentic-swarm-barrier](https://github.com/ramtoo-cell/agentic-swarm-barrier) — Reusable generation-based barrier letting a swarm of agents synchronize at phase boundaries, with timeout handling and straggler reporting.
+- [agentic-synthetic-practice](https://github.com/ramtoo-cell/agentic-synthetic-practice) — Generates synthetic tool-use episodes with known-good traces so agents can practice tool calling offline and measure precision/recall of tool selection.
+- [agentic-syscall-auditor](https://github.com/ramtoo-cell/agentic-syscall-auditor) — Simulated syscall auditing: classifies agent tool calls into syscall-like categories, enforces seccomp-style allowlists, and logs violations.
+- [agentic-task-watchdog](https://github.com/ramtoo-cell/agentic-task-watchdog) — Monitors long-running agent tasks via heartbeats, escalating through warning, intervention, and termination stages when heartbeats go stale.
+- [agentic-temporal-index](https://github.com/ramtoo-cell/agentic-temporal-index) — Time-indexed memory store with interval queries, recency-weighted ranking, and temporal clustering of related episodes.
+- [agentic-timebox](https://github.com/ramtoo-cell/agentic-timebox) — Runs agent steps with hard wall-clock budgets in worker threads, cancelling overruns and distinguishing timeouts from genuine failures.
+- [agentic-token-budget](https://github.com/ramtoo-cell/agentic-token-budget) — Enforces token budgets on agent runs: per-task allowances, reserve thresholds, spend tracking by category, and graceful degradation when low.
+- [agentic-tool-analytics](https://github.com/ramtoo-cell/agentic-tool-analytics) — Aggregates tool-call telemetry into per-tool success rates, latency percentiles, error taxonomies, and cost attribution for agent fleets.
+- [agentic-tool-discovery](https://github.com/ramtoo-cell/agentic-tool-discovery) — Registers candidate tools, probes them with synthetic calls to learn their behavior, and scores capability claims before admitting them to the agent's toolbox.
+- [agentic-tool-migrator](https://github.com/ramtoo-cell/agentic-tool-migrator) — Manages tool deprecation lifecycles: versioned aliases, automatic argument remapping, migration dry-runs, and usage reports for old tool versions.
+- [agentic-tool-search](https://github.com/ramtoo-cell/agentic-tool-search) — TF-IDF ranked keyword search across tool names, descriptions, and schemas so agents can find the right tool from a natural-language intent.
+- [agentic-trace-annotator](https://github.com/ramtoo-cell/agentic-trace-annotator) — Annotates agent traces with human/LLM feedback: span-level labels, issue tags, severity scores, and aggregation of annotations into quality reports.
+- [agentic-trace-diff](https://github.com/ramtoo-cell/agentic-trace-diff) — Diffs two agent execution traces: structural span-tree comparison, attribute deltas, timing changes, and human-readable diff reports.
+- [agentic-trace-exporter](https://github.com/ramtoo-cell/agentic-trace-exporter) — Exports agent traces to observability formats: OTLP-style JSON, Chrome trace events, and Mermaid sequence diagrams for human review.
+- [agentic-trace-recorder](https://github.com/ramtoo-cell/agentic-trace-recorder) — Records deterministic execution traces of agent runs: spans for plans/tool calls/LLM calls, causal parent links, timestamps, and JSONL persistence.
+- [agentic-trace-replayer](https://github.com/ramtoo-cell/agentic-trace-replayer) — Replays recorded agent traces deterministically: seeded RNG, stubbed tool/LLM responses from the trace, and divergence detection vs the original.
+- [agentic-turn-taking](https://github.com/ramtoo-cell/agentic-turn-taking) — Structured turn-taking for multi-agent dialogue: speaker queue, interruption policies, time-boxed turns, and summarizer handoffs between rounds.
+- [agentic-vector-clocks](https://github.com/ramtoo-cell/agentic-vector-clocks) — Vector-clock implementation tracking happened-before relationships between agent events, with merge, compare, and causality-violation detection.
+- [agentic-vickrey-auction](https://github.com/ramtoo-cell/agentic-vickrey-auction) — Second-price sealed-bid auction where the winner pays the runner-up price, encouraging truthful bidding, with reserve and tie handling.
 
-## Track E — Governance at scale
+## Track E — Governance at scale (51 repos)
 
 *Continuous compliance monitors, model inventory & lineage, audit automation, vendor diligence, incident simulation.*
 
-_Landing soon — currently being built._
+- [govops-access-log](https://github.com/ramtoo-cell/govops-access-log) — Logs AI system access events with off-hours and privilege-escalation flagging for audit review.
+- [govops-access-review](https://github.com/ramtoo-cell/govops-access-review) — Runs periodic access recertification campaigns with reviewer decisions, revocation lists, and overdue tracking.
+- [govops-annotation-qa](https://github.com/ramtoo-cell/govops-annotation-qa) — Deterministically samples annotation batches for QA review and computes per-annotator agreement rates.
+- [govops-approval-gate](https://github.com/ramtoo-cell/govops-approval-gate) — Stage-gated model promotion requiring evidence artifacts and approval quorums, reporting the first blocking stage.
+- [govops-attestation-flow](https://github.com/ramtoo-cell/govops-attestation-flow) — Runs control attestation campaigns with due dates, overdue detection, escalation, and completion reporting.
+- [govops-audit-calendar](https://github.com/ramtoo-cell/govops-audit-calendar) — Plans audits across the year with overlap detection, monthly workload, and earliest-slot finding.
+- [govops-bias-budget](https://github.com/ramtoo-cell/govops-bias-budget) — Allocates per-group disparity budgets, tracks consumption against observed gaps, and flags overspend.
+- [govops-bounty-triage](https://github.com/ramtoo-cell/govops-bounty-triage) — Scores AI bug bounty reports, detects duplicate titles via token similarity, and tracks severity SLA clocks.
+- [govops-change-impact](https://github.com/ramtoo-cell/govops-change-impact) — Classifies model changes by type and maps them to required re-validation activities and approval needs.
+- [govops-checklist-runner](https://github.com/ramtoo-cell/govops-checklist-runner) — Runs governance checklists as registered code checks with pass/fail capture, category summaries, and markdown reports.
+- [govops-consent-ledger](https://github.com/ramtoo-cell/govops-consent-ledger) — Append-only data-subject consent ledger with grant/withdraw events and point-in-time consent checks.
+- [govops-control-drift-monitor](https://github.com/ramtoo-cell/govops-control-drift-monitor) — Captures baselines of control configurations and flags drift with severity ratings and a human-readable report.
+- [govops-control-library](https://github.com/ramtoo-cell/govops-control-library) — A searchable library of control definitions with framework tags and coverage analysis against implemented controls.
+- [govops-control-sampler](https://github.com/ramtoo-cell/govops-control-sampler) — Attribute sampling for control testing: sample-size math, seeded selection, and deviation-rate evaluation.
+- [govops-dashgen](https://github.com/ramtoo-cell/govops-dashgen) — Generates static, self-contained HTML governance dashboards from metrics and tables with RAG status coloring.
+- [govops-data-classifier](https://github.com/ramtoo-cell/govops-data-classifier) — Rule-based classifier labeling dataset columns public/internal/confidential/restricted with fail-safe tie-breaking.
+- [govops-dataset-citation](https://github.com/ramtoo-cell/govops-dataset-citation) — Tracks dataset provenance and licenses, validates them against allow/deny lists, and generates citations.
+- [govops-dpia-flow](https://github.com/ramtoo-cell/govops-dpia-flow) — Runs data protection impact assessments through screening, weighted risk scoring, consultation, and sign-off.
+- [govops-eu-act-tracker](https://github.com/ramtoo-cell/govops-eu-act-tracker) — Maps EU AI Act obligations by system risk class with applicability, prohibited-use verdicts, and compliance scoring.
+- [govops-eval-scheduler](https://github.com/ramtoo-cell/govops-eval-scheduler) — Schedules recurring model evaluations on cadence with due/overdue tracking and run history.
+- [govops-evidence-collector](https://github.com/ramtoo-cell/govops-evidence-collector) — Collects audit evidence artifacts with SHA-256 fingerprints, a verifiable manifest, and tamper detection.
+- [govops-exception-register](https://github.com/ramtoo-cell/govops-exception-register) — Logs policy exceptions and risk acceptances with owners, approvers, expiry dates, and renewal tracking.
+- [govops-finding-tracker](https://github.com/ramtoo-cell/govops-finding-tracker) — Tracks audit findings through remediation and independent verification with aging, overdue, and severity analytics.
+- [govops-framework-mapper](https://github.com/ramtoo-cell/govops-framework-mapper) — Maps controls between governance frameworks with coverage scoring, unmapped-control detection, and mapping matrices.
+- [govops-guardrail-metrics](https://github.com/ramtoo-cell/govops-guardrail-metrics) — Tracks guardrail trigger precision and rates with tuning guidance from reviewer feedback.
+- [govops-incident-triage](https://github.com/ramtoo-cell/govops-incident-triage) — Scores AI incidents on weighted impact factors into SEV levels with team routing and SLA deadlines.
+- [govops-kpi-tracker](https://github.com/ramtoo-cell/govops-kpi-tracker) — Tracks governance KPIs against targets with direction-aware RAG status, tolerance bands, and trend analysis.
+- [govops-lineage-dag](https://github.com/ramtoo-cell/govops-lineage-dag) — Tracks dataset-to-model-to-deployment lineage as a DAG with cycle detection, topological ordering, and blast-radius queries.
+- [govops-model-card-diff](https://github.com/ramtoo-cell/govops-model-card-diff) — Diffs two model card versions field by field with dotted paths and a human-readable summary.
+- [govops-model-changelog](https://github.com/ramtoo-cell/govops-model-changelog) — Structured model release changelogs with monotonic versioning, category sections, and markdown rendering.
+- [govops-model-debt](https://github.com/ramtoo-cell/govops-model-debt) — Registers model technical debt with interest accrual, paydown tracking, and highest-interest-first priority.
+- [govops-model-inventory](https://github.com/ramtoo-cell/govops-model-inventory) — Central registry of every AI model in the estate with ownership, risk tier, lifecycle status, and dataset links.
+- [govops-modelcard-linter](https://github.com/ramtoo-cell/govops-modelcard-linter) — Validates model cards against a required-section schema, flagging missing sections, fields, and empty values.
+- [govops-policy-attestation](https://github.com/ramtoo-cell/govops-policy-attestation) — Runs policy attestation campaigns with assignee tracking, due dates, overdue lists, and completion rates.
+- [govops-policy-regression](https://github.com/ramtoo-cell/govops-policy-regression) — Pins expected policy outcomes for a case corpus and detects regressions versus fixes when policies change.
+- [govops-policy-versioner](https://github.com/ramtoo-cell/govops-policy-versioner) — Versions policy documents with numbered revisions, authors, dates, and unified diffs between versions.
+- [govops-postmortem-kit](https://github.com/ramtoo-cell/govops-postmortem-kit) — Builds incident postmortems with sorted timelines, five-whys analysis, action items, and markdown rendering.
+- [govops-prompt-linter](https://github.com/ramtoo-cell/govops-prompt-linter) — Lints system prompts against governance rules with forbid/require patterns, match spans, and severities.
+- [govops-redteam-planner](https://github.com/ramtoo-cell/govops-redteam-planner) — Schedules red-team exercises against attack techniques with time-windowed coverage and stale-technique planning.
+- [govops-regdiff-engine](https://github.com/ramtoo-cell/govops-regdiff-engine) — Diffs two versions of a regulatory rulebook into added, removed, and changed rules with unified text diffs.
+- [govops-release-checklist](https://github.com/ramtoo-cell/govops-release-checklist) — Release gates with per-role sign-offs, readiness checks, and blocker lists for AI model releases.
+- [govops-retention-enforcer](https://github.com/ramtoo-cell/govops-retention-enforcer) — Enforces retention schedules per data class, lists disposal candidates, and never deletes records under legal hold.
+- [govops-risk-appetite](https://github.com/ramtoo-cell/govops-risk-appetite) — Binds metrics to risk appetite thresholds and reports breaches with violation margins.
+- [govops-risk-scorer](https://github.com/ramtoo-cell/govops-risk-scorer) — Scores AI use cases on five weighted risk factors into a 0-100 score and tier, with a likelihood-by-impact matrix helper.
+- [govops-sla-tracker](https://github.com/ramtoo-cell/govops-sla-tracker) — Tracks vendor SLA targets, records measurements, computes compliance, and detects breach streaks.
+- [govops-sod-matrix](https://github.com/ramtoo-cell/govops-sod-matrix) — Detects toxic permission pairs held by single users and scores SoD conflict risk across the organization.
+- [govops-synthetic-data](https://github.com/ramtoo-cell/govops-synthetic-data) — Validates synthetic datasets for privacy overlap, value ranges, and distribution drift against real data.
+- [govops-tabletop-sim](https://github.com/ramtoo-cell/govops-tabletop-sim) — Runs AI incident tabletop exercises as code: scripted injects, recorded team responses, coverage scoring, and after-action reports.
+- [govops-third-party-ai](https://github.com/ramtoo-cell/govops-third-party-ai) — Registers third-party AI components with risk tiers, a tier decision matrix, and periodic review tracking.
+- [govops-vendor-diligence](https://github.com/ramtoo-cell/govops-vendor-diligence) — Scores third-party AI vendor questionnaires with weighted questions, category rollups, approval bands, and gap lists.
+- [govops-whistleblower](https://github.com/ramtoo-cell/govops-whistleblower) — Anonymous whistleblower intake with hashed reporter tokens, case lifecycle, and oversight summaries.
 
-## Track F — AGI-direction research engineering
+## Track F — Reasoning evaluation (6 repos)
 
-*World models, curiosity-driven exploration, meta-learning, scaling-law estimators, synthetic-data flywheels, self-improvement.*
+*Benchmarks and scoring tools for conceptual reasoning, calibration and rubric reliability.*
 
-_Landing soon — currently being built._
+- [frontier-reasoning-bench](https://github.com/ramtoo-cell/frontier-reasoning-bench) — Step-level invariant verification harnesses & failure taxonomies for conceptual reasoning in LLMs: mechanism design, deontic modal logic, regulatory trade-offs, and epistemic calibration.
+- [policy-reasoning-bench](https://github.com/ramtoo-cell/policy-reasoning-bench) — Hand-built benchmark of regulatory and cost-benefit analysis tasks with expert rubrics — philosophy, economics, law/policy.
+- [reasoning-calibration-audit](https://github.com/ramtoo-cell/reasoning-calibration-audit) — When should a reasoning system abstain instead of answering confidently? Python research prototype with synthetic fixtures.
+- [reasoning-eval-harness](https://github.com/ramtoo-cell/reasoning-eval-harness) — Standalone harness for structured-reasoning evals: register task suites, run any model callable, report accuracy, calibration, and failure taxonomy.
+- [reasoning-paired-evals](https://github.com/ramtoo-cell/reasoning-paired-evals) — Paired reasoning evaluation: bootstrap uncertainty and exact discordance tests. Python research prototype with synthetic fixtures.
+- [reasoning-rubric-reliability](https://github.com/ramtoo-cell/reasoning-rubric-reliability) — Do two reviewers agree on the reasoning judgments a benchmark depends on? Python research prototype with synthetic fixtures.
 
 ---
-*Total: 100 repositories. Profile: https://github.com/ramtoo-cell*
+*Total: 349 repositories. Profile: https://github.com/ramtoo-cell*
